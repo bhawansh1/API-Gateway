@@ -118,7 +118,9 @@ npm start
 ---
 
 ## 👨‍💻 Author
-**Your Name**
-*Software Engineer | Backend Specialist*
+**Bhawansh Singh**
+*Software Engineer | Backend | Problem Solving*
 
-> *Passionate about building scalable distributed systems and clean, maintainable architecture.*
+> *Software engineer with a strong focus on problem solving and clean code. I have strong foundation in Data Structures & Algorithms, which has helped me build solid algorithmic thinking and write efficient, optimized solutions.
+I work comfortably with JavaScript, React, Node, Angular, and REST APIs, and enjoy building responsive, user-friendly applications. I also have experience writing backend logic using Node and C++, and collaborating using Git in team-based environments.
+I value code quality, scalability, and continuous learning, and I enjoy taking ownership of problems from understanding requirements to delivering reliable solutions.*
